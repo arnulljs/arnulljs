@@ -67,7 +67,7 @@
 ###
 - 🔭 I’m currently working on: [ajxpiaCMA](https://github.com/arnulljs/ajxpiacma)
 
-- 🌱 I’m currently learning: **Advanced C/C++**
+- 🌱 I’m currently learning: **Operating Systems (C/C++)**
 
 - 👨‍💻 All of my projects are available at: [https://github.com/arnulljs](https://github.com/arnulljs)
 
