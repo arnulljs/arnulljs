@@ -65,9 +65,9 @@
 </div>
 
 ###
-- 🔭 I’m currently working on: [SENSEable](https://github.com/arnulljs/SENSEable)
+- 🔭 I’m currently working on: [ajxpiaCMA](https://github.com/arnulljs/ajxpiacma)
 
-- 🌱 I’m currently learning: **Assembly**
+- 🌱 I’m currently learning: **Advanced C/C++**
 
 - 👨‍💻 All of my projects are available at: [https://github.com/arnulljs](https://github.com/arnulljs)
 
